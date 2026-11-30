@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\bin\Debug\net8.0\lab2flyweight.exe
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\bin\Debug\net8.0\lab2flyweight.deps.json
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\bin\Debug\net8.0\lab2flyweight.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\bin\Debug\net8.0\lab2flyweight.dll
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\bin\Debug\net8.0\lab2flyweight.pdb
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.dll
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\refint\lab2flyweight.dll
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.pdb
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\lab2flyweight.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab2\lab2flyweight\obj\Debug\net8.0\ref\lab2flyweight.dll

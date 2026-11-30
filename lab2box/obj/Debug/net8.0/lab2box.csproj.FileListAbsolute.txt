@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab2\lab2box\bin\Debug\net8.0\lab2box.exe
+C:\Users\tolik\source\repos\engilab2\lab2box\bin\Debug\net8.0\lab2box.deps.json
+C:\Users\tolik\source\repos\engilab2\lab2box\bin\Debug\net8.0\lab2box.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab2\lab2box\bin\Debug\net8.0\lab2box.dll
+C:\Users\tolik\source\repos\engilab2\lab2box\bin\Debug\net8.0\lab2box.pdb
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.dll
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\refint\lab2box.dll
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.pdb
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\lab2box.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab2\lab2box\obj\Debug\net8.0\ref\lab2box.dll

@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\bin\Debug\net8.0\lab2adapter.exe
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\bin\Debug\net8.0\lab2adapter.deps.json
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\bin\Debug\net8.0\lab2adapter.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\bin\Debug\net8.0\lab2adapter.dll
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\bin\Debug\net8.0\lab2adapter.pdb
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.dll
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\refint\lab2adapter.dll
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.pdb
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\lab2adapter.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab2\lab2adapter\lab2adapter\obj\Debug\net8.0\ref\lab2adapter.dll

@@ -1,0 +1,14 @@
+C:\Users\tolik\source\repos\engilab2\lab2bridge\bin\Debug\net8.0\lab2bridge.exe
+C:\Users\tolik\source\repos\engilab2\lab2bridge\bin\Debug\net8.0\lab2bridge.deps.json
+C:\Users\tolik\source\repos\engilab2\lab2bridge\bin\Debug\net8.0\lab2bridge.runtimeconfig.json
+C:\Users\tolik\source\repos\engilab2\lab2bridge\bin\Debug\net8.0\lab2bridge.dll
+C:\Users\tolik\source\repos\engilab2\lab2bridge\bin\Debug\net8.0\lab2bridge.pdb
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.AssemblyInfoInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.AssemblyInfo.cs
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.csproj.CoreCompileInputs.cache
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.dll
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\refint\lab2bridge.dll
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.pdb
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\lab2bridge.genruntimeconfig.cache
+C:\Users\tolik\source\repos\engilab2\lab2bridge\obj\Debug\net8.0\ref\lab2bridge.dll
